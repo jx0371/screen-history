@@ -1,0 +1,36 @@
+[project]
+name = "screening-history-across-sites"
+version = "0.1.0"
+description = "Reading screening history across sites to catch interval breast cancers in dense breasts"
+requires-python = ">=3.11"
+dependencies = ["torch==2.11.0","numpy==2.4.3","scipy==1.17.1","omegaconf==2.3.0"]
+
+[project.scripts]
+roundhistory = "roundhistory.study:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "code"}
+packages = ["roundhistory"]
+
+[tool.black]
+target-version = ["py311"]
+line-length = 100
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.ruff]
+line-length = 100
+
+[tool.mypy]
+strict = true
+files = ["code/roundhistory"]
+
+[[tool.mypy.overrides]]
+module = ["scipy.*"]
+ignore_missing_imports = true

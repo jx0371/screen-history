@@ -1,0 +1,43 @@
+paper:
+  title: Reading screening history across sites to catch interval breast cancers in dense breasts
+  development_sites: [A, B, C, D]
+  external_sites: [E, F]
+  forward_sites: [A, B, D, F]
+  horizon_months: 24
+  held_months: 18
+  forward_start: '2024-01-01'
+  forward_end: '2025-12-31'
+  outcome_close: '2026-06-30'
+  rounds: 120
+  epochs: 2
+  operating_point: 0.018
+  bootstrap_resamples: 2000
+  confidence: 0.95
+  reader_recall: 0.035
+  matched_controls: 4
+  clinically_important_difference: 0.02
+  stability_window: 500
+  stability_trigger: 0.12
+  recall_limit: 0.06
+  ppv_floor: 0.08
+engineering:
+  temporal_start: '2022-07-01'
+  validation_fraction: 0.2
+  seed: 71
+  image_side: 96
+  lower_quantile: 0.01
+  upper_quantile: 0.99
+  width: 12
+  expansion_factor: 2
+  state: 32
+  head: 24
+  batch: 8
+  learning_rate: 0.001
+  weight_decay: 0.0
+  proximal_weight: 0.0
+  drift_bins: 20
+  matching_age_band: 5
+  optimizer: AdamW
+  objective: complete_outcome_binary_cross_entropy
+  precision: float32
+  accelerator: cpu

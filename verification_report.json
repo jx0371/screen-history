@@ -1,0 +1,779 @@
+{
+  "status": "PARTIALLY_VERIFIED",
+  "paper_crosscheck": {
+    "status": "PASS",
+    "pdf_digest_matches": true,
+    "pages": 25,
+    "claims": [
+      {
+        "id": "scope",
+        "source_and_symbol_check": "PASS",
+        "source_page": 21,
+        "anchor_present": true,
+        "code_locations": []
+      },
+      {
+        "id": "selection",
+        "source_and_symbol_check": "PASS",
+        "source_page": 16,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/records.py",
+            "symbol": "exclusion",
+            "line": 209,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/records.py",
+            "symbol": "Archive.accrue",
+            "line": 269,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "outcome",
+        "source_and_symbol_check": "PASS",
+        "source_page": 16,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/records.py",
+            "symbol": "endpoint",
+            "line": 177,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/images.py",
+            "symbol": "observable",
+            "line": 22,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "clinical-adjudication",
+        "source_and_symbol_check": "PASS",
+        "source_page": 16,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/discrimination.py",
+            "symbol": "kappa",
+            "line": 303,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "split",
+        "source_and_symbol_check": "PASS",
+        "source_page": 4,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/records.py",
+            "symbol": "Boundaries.assign",
+            "line": 303,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/records.py",
+            "symbol": "partitions",
+            "line": 319,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "forward",
+        "source_and_symbol_check": "PASS",
+        "source_page": 17,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/records.py",
+            "symbol": "partitions",
+            "line": 319,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/experiment.py",
+            "symbol": "Cohort.close_for",
+            "line": 145,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "equation-1",
+        "source_and_symbol_check": "PASS",
+        "source_page": 18,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/evolution.py",
+            "symbol": "DensityEvolution.forward",
+            "line": 104,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "change",
+        "source_and_symbol_check": "PASS",
+        "source_page": 18,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/evolution.py",
+            "symbol": "DensityEvolution.forward",
+            "line": 104,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "readout",
+        "source_and_symbol_check": "PASS",
+        "source_page": 18,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/evolution.py",
+            "symbol": "LocalReadout.forward",
+            "line": 225,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/heldout.py",
+            "symbol": "observed_scores",
+            "line": 38,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "training-loss",
+        "source_and_symbol_check": "PASS",
+        "source_page": 20,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/evolution.py",
+            "symbol": "binary_objective",
+            "line": 251,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/images.py",
+            "symbol": "observable",
+            "line": 22,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "encoder",
+        "source_and_symbol_check": "PASS",
+        "source_page": 18,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/images.py",
+            "symbol": "normalize",
+            "line": 70,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/evolution.py",
+            "symbol": "ImageDescription.forward",
+            "line": 68,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "param-scale",
+        "source_and_symbol_check": "PASS",
+        "source_page": 18,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/evolution.py",
+            "symbol": "ScreeningModel.parameter_counts",
+            "line": 245,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "federation",
+        "source_and_symbol_check": "PASS",
+        "source_page": 19,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/federation.py",
+            "symbol": "common_state",
+            "line": 48,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/federation.py",
+            "symbol": "Federation.advance",
+            "line": 215,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/federation.py",
+            "symbol": "Federation.local_fit",
+            "line": 168,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/sitegroup.py",
+            "symbol": "coordinated_fit",
+            "line": 135,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "grid",
+        "source_and_symbol_check": "PASS",
+        "source_page": 19,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/heldout.py",
+            "symbol": "supplied_grid",
+            "line": 171,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/heldout.py",
+            "symbol": "tune",
+            "line": 200,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "table-1",
+        "source_and_symbol_check": "PASS",
+        "source_page": 9,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/scorebook.py",
+            "symbol": "arm_reports",
+            "line": 168,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/discrimination.py",
+            "symbol": "site_spread",
+            "line": 312,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/heldout.py",
+            "symbol": "select_head",
+            "line": 30,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "table-2-clinical",
+        "source_and_symbol_check": "PASS",
+        "source_page": 9,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/transport.py",
+            "symbol": "fit_density_age",
+            "line": 75,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/transport.py",
+            "symbol": "clinical_comparison",
+            "line": 123,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/scorebook.py",
+            "symbol": "comparison",
+            "line": 211,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "table-2-baselines",
+        "source_and_symbol_check": "PASS",
+        "source_page": 9,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/evolution.py",
+            "symbol": "ComparisonScan",
+            "line": 141,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/experiment.py",
+            "symbol": "Variant",
+            "line": 20,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/evolution.py",
+            "symbol": "proximal_penalty",
+            "line": 259,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/heldout.py",
+            "symbol": "pooled_reference",
+            "line": 247,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "table-2-unavailable",
+        "source_and_symbol_check": "PASS",
+        "source_page": 9,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/scorebook.py",
+            "symbol": "comparison",
+            "line": 211,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "table-3",
+        "source_and_symbol_check": "PASS",
+        "source_page": 10,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/evolution.py",
+            "symbol": "Design",
+            "line": 21,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/evolution.py",
+            "symbol": "SharedHistory.forward",
+            "line": 193,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/scorebook.py",
+            "symbol": "ablation_table",
+            "line": 324,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/discrimination.py",
+            "symbol": "interaction",
+            "line": 318,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "matched",
+        "source_and_symbol_check": "PASS",
+        "source_page": 20,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/matching.py",
+            "symbol": "match_controls",
+            "line": 50,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/matching.py",
+            "symbol": "conditional_fit",
+            "line": 137,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/scorebook.py",
+            "symbol": "association",
+            "line": 285,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "stresses",
+        "source_and_symbol_check": "PASS",
+        "source_page": 4,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/heldout.py",
+            "symbol": "robustness",
+            "line": 326,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/scorebook.py",
+            "symbol": "horizon_profile",
+            "line": 257,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/transport.py",
+            "symbol": "threshold_perturbation",
+            "line": 149,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/transport.py",
+            "symbol": "leave_site_out_figures",
+            "line": 181,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "roc",
+        "source_and_symbol_check": "PASS",
+        "source_page": 20,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/discrimination.py",
+            "symbol": "delong",
+            "line": 102,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/discrimination.py",
+            "symbol": "stratified_difference",
+            "line": 265,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/discrimination.py",
+            "symbol": "wilson",
+            "line": 70,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "calibration",
+        "source_and_symbol_check": "PASS",
+        "source_page": 19,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/calibration.py",
+            "symbol": "mle_calibration",
+            "line": 67,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/calibration.py",
+            "symbol": "reliability",
+            "line": 24,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/calibration.py",
+            "symbol": "mean_absolute_gap",
+            "line": 51,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "utility",
+        "source_and_symbol_check": "PASS",
+        "source_page": 6,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/discrimination.py",
+            "symbol": "confusion",
+            "line": 158,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/discrimination.py",
+            "symbol": "decision_curve",
+            "line": 183,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/discrimination.py",
+            "symbol": "fixed_specificity",
+            "line": 248,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "table-4",
+        "source_and_symbol_check": "PASS",
+        "source_page": 10,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/readback.py",
+            "symbol": "load_log",
+            "line": 110,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/readback.py",
+            "symbol": "coverage",
+            "line": 153,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/study.py",
+            "symbol": "workload_analysis",
+            "line": 102,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "read-back",
+        "source_and_symbol_check": "PASS",
+        "source_page": 19,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/readback.py",
+            "symbol": "readback",
+            "line": 306,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/readback.py",
+            "symbol": "reading_budget",
+            "line": 348,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "stability",
+        "source_and_symbol_check": "PASS",
+        "source_page": 19,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/readback.py",
+            "symbol": "hist_distance",
+            "line": 190,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/readback.py",
+            "symbol": "drift_windows",
+            "line": 214,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/readback.py",
+            "symbol": "compare_limits",
+            "line": 372,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "table-5",
+        "source_and_symbol_check": "PASS",
+        "source_page": 20,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/readers.py",
+            "symbol": "crossed_design",
+            "line": 75,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/readers.py",
+            "symbol": "paired_reader_contrast",
+            "line": 181,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/readers.py",
+            "symbol": "reader_agreement",
+            "line": 151,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/consistency.py",
+            "symbol": "reader_arithmetic",
+            "line": 99,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "table-6",
+        "source_and_symbol_check": "PASS",
+        "source_page": 11,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/records.py",
+            "symbol": "Archive.accrue",
+            "line": 269,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/evolution.py",
+            "symbol": "SharedHistory.forward",
+            "line": 193,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/readback.py",
+            "symbol": "reading_budget",
+            "line": 348,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "subgroups",
+        "source_and_symbol_check": "PASS",
+        "source_page": 8,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/scorebook.py",
+            "symbol": "subgroup_areas",
+            "line": 240,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/transport.py",
+            "symbol": "era_comparison",
+            "line": 204,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "communication",
+        "source_and_symbol_check": "PASS",
+        "source_page": 19,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/federation.py",
+            "symbol": "state_size",
+            "line": 44,
+            "status": "PASS"
+          },
+          {
+            "file": "code/roundhistory/consistency.py",
+            "symbol": "reported_arithmetic",
+            "line": 174,
+            "status": "PASS"
+          }
+        ]
+      },
+      {
+        "id": "empirical",
+        "source_and_symbol_check": "PASS",
+        "source_page": 21,
+        "anchor_present": true,
+        "code_locations": []
+      },
+      {
+        "id": "contributing-priors",
+        "source_and_symbol_check": "PASS",
+        "source_page": 17,
+        "anchor_present": true,
+        "code_locations": [
+          {
+            "file": "code/roundhistory/evolution.py",
+            "symbol": "Trajectory",
+            "line": 81,
+            "status": "PASS"
+          }
+        ]
+      }
+    ],
+    "table_score_literal_check": {
+      "status": "PASS",
+      "checked_values": 70,
+      "literal_matches": []
+    }
+  },
+  "engineering_checks": {
+    "command_line": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "ruff": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "mypy": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "black": {
+      "status": "PASS",
+      "exit_code": 0
+    },
+    "isort": {
+      "status": "PASS",
+      "exit_code": 0
+    }
+  },
+  "source_inventory": {
+    "status": "PASS",
+    "by_role": {
+      "verification": {
+        "substantive_lines": 294,
+        "ast_statements": 204,
+        "physical_lines": 362
+      },
+      "study": {
+        "substantive_lines": 3543,
+        "ast_statements": 2589,
+        "physical_lines": 4257
+      }
+    },
+    "substantive_lines": 3837,
+    "line_requirement": {
+      "minimum": 4500,
+      "status": "FAIL"
+    },
+    "duplicate_function_bodies": [],
+    "repeated_five_statement_study_blocks": [],
+    "empty_functions_or_pass": [],
+    "code_comments": []
+  },
+  "text_and_graph_checks": {
+    "status": "PASS",
+    "flagged_paths": [],
+    "unreferenced_study_modules": [],
+    "dataset_link_count": 0
+  }
+}

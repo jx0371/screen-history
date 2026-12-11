@@ -1,0 +1,140 @@
+{
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "file": ".pre-commit-config.yaml",
+      "bytes": 162,
+      "sha256": "02cfd0de98712746e0680b45a2e2e44b064a182166b84b04739f363032953831"
+    },
+    {
+      "file": "NOTICE",
+      "bytes": 298,
+      "sha256": "da934c05d25dbd26f2140b11e11481a66e27a8438b29dbf5c38fcd1cb79a0a5d"
+    },
+    {
+      "file": "README.md",
+      "bytes": 488,
+      "sha256": "70cd3c2b7227ad349682919f5712787ee03334548d96914e8c60ec4518e7358b"
+    },
+    {
+      "file": "claim_to_code.json",
+      "bytes": 18545,
+      "sha256": "0e93492b47d703ff199c1a678316c5ce6d340d56d4b1329fa232a8c27009b484"
+    },
+    {
+      "file": "code/Dockerfile",
+      "bytes": 184,
+      "sha256": "0dda6d4ebeb9d5c652f994e30431fbb0691e36b68608d431650546088391b72e"
+    },
+    {
+      "file": "code/checks/release_evidence.py",
+      "bytes": 13141,
+      "sha256": "b38a404b811479635b8a84b9a70781877f8cf47b850a79b742dfcb06ba7669a8"
+    },
+    {
+      "file": "code/roundhistory/__init__.py",
+      "bytes": 47,
+      "sha256": "0c8e92cfaa642c30115d3be7be78ac7091115482ab8b43dd01d6f9bd9722fbdb"
+    },
+    {
+      "file": "code/roundhistory/calibration.py",
+      "bytes": 4258,
+      "sha256": "520f87cfacda8fc784dbcbfc0c6dd9bc79f3684dbdb4d349c489045cf1fa5626"
+    },
+    {
+      "file": "code/roundhistory/consistency.py",
+      "bytes": 7728,
+      "sha256": "c90c8df646648612445c973c9026f7b8614aa6be60ce501ca6588baad7f3640e"
+    },
+    {
+      "file": "code/roundhistory/discrimination.py",
+      "bytes": 10363,
+      "sha256": "78e35303875c945273f288d97652c20b1767b557a5cda704fee8ccd6659a66d9"
+    },
+    {
+      "file": "code/roundhistory/evolution.py",
+      "bytes": 10153,
+      "sha256": "a9720513594362ee7ae2bfa9fa9348fb5245509264fc3becc74a353d426e09be"
+    },
+    {
+      "file": "code/roundhistory/experiment.py",
+      "bytes": 7739,
+      "sha256": "c59584f7c3c0c85b3963e7c00b8eefe3a96d62b04234d79f6cff8c52927c27d7"
+    },
+    {
+      "file": "code/roundhistory/federation.py",
+      "bytes": 11597,
+      "sha256": "999ae3a0fc76a06bec93cb2087f8c7ce569aa05fdb722e7b4bec6dbc83ad1014"
+    },
+    {
+      "file": "code/roundhistory/heldout.py",
+      "bytes": 13619,
+      "sha256": "cfe50fc682e7207fd28b0395fcbda6aae2e6fad446c0d89c67bd24c8053fa58d"
+    },
+    {
+      "file": "code/roundhistory/images.py",
+      "bytes": 6856,
+      "sha256": "e430e0da0f0511254d34b3d80e96fb47ed2cd9496c3a9eb0c91bcbaf7ace0284"
+    },
+    {
+      "file": "code/roundhistory/matching.py",
+      "bytes": 6060,
+      "sha256": "c5087fc7cf812c9eee930a3c6db5f75daa9f930302dbe69aa063b645a4f0cac0"
+    },
+    {
+      "file": "code/roundhistory/readback.py",
+      "bytes": 12446,
+      "sha256": "df8fe494739410508c31f44777fd6ed5da73833d7de4509371f1aba74fa9d25d"
+    },
+    {
+      "file": "code/roundhistory/readers.py",
+      "bytes": 7847,
+      "sha256": "cfc81618c7e7abc1e63253acfa0f6ca6487d4163d9b759b950e514dc36e6f917"
+    },
+    {
+      "file": "code/roundhistory/records.py",
+      "bytes": 12330,
+      "sha256": "750040fc5df6ab630ab23b33c874588951fa50f5f5fa6f91766ec24c0871f5e6"
+    },
+    {
+      "file": "code/roundhistory/scorebook.py",
+      "bytes": 12372,
+      "sha256": "5217484f181ea097ff720d9f54e35af541298307d09fa48b466a77174e950a97"
+    },
+    {
+      "file": "code/roundhistory/sitegroup.py",
+      "bytes": 7293,
+      "sha256": "2256957290a360a51c2cf90c29cb350fa15aa706fb86a263856dac2908bab986"
+    },
+    {
+      "file": "code/roundhistory/study.py",
+      "bytes": 10201,
+      "sha256": "6ee7c4a02eff325e7389d1760fa062713ed2e4cca88c5bdd23cc8e6e476e489f"
+    },
+    {
+      "file": "code/roundhistory/transport.py",
+      "bytes": 9622,
+      "sha256": "5363fd2f547403c6f1fd65f5b57f04304304e6ab5e9a0e901af4ed1e5300d531"
+    },
+    {
+      "file": "dataset_urls.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "protocol/history.yaml",
+      "bytes": 1022,
+      "sha256": "15800156f3d2bef7c0a6f533fac7bf49ffcf8878fe588ddccf871aaf6b8e038d"
+    },
+    {
+      "file": "pyproject.toml",
+      "bytes": 777,
+      "sha256": "e6dc0151d48b650b9ee418580b30a20088a3c47a1e738bd9bb4f5214bbe9d47a"
+    },
+    {
+      "file": "verification_report.json",
+      "bytes": 20371,
+      "sha256": "2f8a3b0ffaeed2e2072f71cc5ba0694669c155a3e8099ee38ae4a5e9963f4300"
+    }
+  ]
+}

@@ -1,0 +1,638 @@
+{
+  "title": "Reading screening history across sites to catch interval breast cancers in dense breasts",
+  "source": {
+    "file": "Reading_screening_history_across_sites_to_catch_interval_breast_cancers_in_dense_breasts.pdf",
+    "sha256": "31376a334768b50ed746cbff540a3b59b3b9a2b667796e4ee2cd4f0b5ad9513b",
+    "pages": 25
+  },
+  "claims": [
+    {
+      "id": "scope",
+      "section": "4.11",
+      "page": 21,
+      "anchor": "Measured values: none",
+      "statement": "Provenance of the manuscript’s reported figures.",
+      "scope": "documented",
+      "symbols": []
+    },
+    {
+      "id": "selection",
+      "section": "4.2",
+      "page": 16,
+      "anchor": "a BI-RADS density category of c or d",
+      "statement": "Negative index screen at ages 50–69, density c/d, a retrievable earlier screen and no previous breast cancer.",
+      "scope": "implemented",
+      "symbols": [
+        {
+          "file": "code/roundhistory/records.py",
+          "symbol": "exclusion"
+        },
+        {
+          "file": "code/roundhistory/records.py",
+          "symbol": "Archive.accrue"
+        }
+      ]
+    },
+    {
+      "id": "outcome",
+      "section": "4.2",
+      "page": 16,
+      "anchor": "before the next invitation if that came sooner",
+      "statement": "Interval cancer after the negative index screen, within 24 months and before an earlier next invitation.",
+      "scope": "implemented",
+      "symbols": [
+        {
+          "file": "code/roundhistory/records.py",
+          "symbol": "endpoint"
+        },
+        {
+          "file": "code/roundhistory/images.py",
+          "symbol": "observable"
+        }
+      ]
+    },
+    {
+      "id": "clinical-adjudication",
+      "section": "4.2",
+      "page": 16,
+      "anchor": "Two clinicians at each site adjudicated",
+      "statement": "Two-clinician adjudication with cross-site agreement on 200 records.",
+      "scope": "unavailable",
+      "symbols": [
+        {
+          "file": "code/roundhistory/discrimination.py",
+          "symbol": "kappa"
+        }
+      ]
+    },
+    {
+      "id": "split",
+      "section": "2.1, 4.7",
+      "page": 4,
+      "anchor": "Sites A to D supplied an 18-month",
+      "statement": "18-month temporal block at A–D, external assessment at E/F, development validation stratified by site and year.",
+      "scope": "implemented",
+      "symbols": [
+        {
+          "file": "code/roundhistory/records.py",
+          "symbol": "Boundaries.assign"
+        },
+        {
+          "file": "code/roundhistory/records.py",
+          "symbol": "partitions"
+        }
+      ]
+    },
+    {
+      "id": "forward",
+      "section": "4.3",
+      "page": 17,
+      "anchor": "There is no patient overlap",
+      "statement": "January 2024 to December 2025 at A, B, D and F with separate participants.",
+      "scope": "implemented",
+      "symbols": [
+        {
+          "file": "code/roundhistory/records.py",
+          "symbol": "partitions"
+        },
+        {
+          "file": "code/roundhistory/experiment.py",
+          "symbol": "Cohort.close_for"
+        }
+      ]
+    },
+    {
+      "id": "equation-1",
+      "section": "4.5, equation 1",
+      "page": 18,
+      "anchor": "the interval is inside the exponent",
+      "statement": "Density-conditioned state transition over elapsed months plus the current linear input.",
+      "scope": "implemented",
+      "symbols": [
+        {
+          "file": "code/roundhistory/evolution.py",
+          "symbol": "DensityEvolution.forward"
+        }
+      ]
+    },
+    {
+      "id": "change",
+      "section": "4.5",
+      "page": 18,
+      "anchor": "how far it would have moved had the tissue been stable",
+      "statement": "Deviation of the observed transition from stable tissue, accumulated across rounds.",
+      "scope": "engineering",
+      "symbols": [
+        {
+          "file": "code/roundhistory/evolution.py",
+          "symbol": "DensityEvolution.forward"
+        }
+      ]
+    },
+    {
+      "id": "readout",
+      "section": "4.5",
+      "page": 18,
+      "anchor": "a logistic function of the final summary",
+      "statement": "Local logistic readout of the final state and accumulated movement.",
+      "scope": "engineering",
+      "symbols": [
+        {
+          "file": "code/roundhistory/evolution.py",
+          "symbol": "LocalReadout.forward"
+        },
+        {
+          "file": "code/roundhistory/heldout.py",
+          "symbol": "observed_scores"
+        }
+      ]
+    },
+    {
+      "id": "training-loss",
+      "section": "4.10",
+      "page": 20,
+      "anchor": "the proportional-hazards formulation",
+      "statement": "Proportional-hazards framing and logistic 24-month risk. The implemented objective is complete-outcome binary cross-entropy.",
+      "scope": "engineering",
+      "symbols": [
+        {
+          "file": "code/roundhistory/evolution.py",
+          "symbol": "binary_objective"
+        },
+        {
+          "file": "code/roundhistory/images.py",
+          "symbol": "observable"
+        }
+      ]
+    },
+    {
+      "id": "encoder",
+      "section": "4.6",
+      "page": 18,
+      "anchor": "the image encoder",
+      "statement": "Shared encoder for round-level image descriptions.",
+      "scope": "engineering",
+      "symbols": [
+        {
+          "file": "code/roundhistory/images.py",
+          "symbol": "normalize"
+        },
+        {
+          "file": "code/roundhistory/evolution.py",
+          "symbol": "ImageDescription.forward"
+        }
+      ]
+    },
+    {
+      "id": "param-scale",
+      "section": "4.6",
+      "page": 18,
+      "anchor": "1.12 million of 42.7",
+      "statement": "Manuscript budget of 42.7 million total parameters and 1.12 million local readout parameters.",
+      "scope": "unavailable",
+      "symbols": [
+        {
+          "file": "code/roundhistory/evolution.py",
+          "symbol": "ScreeningModel.parameter_counts"
+        }
+      ]
+    },
+    {
+      "id": "federation",
+      "section": "4.6",
+      "page": 19,
+      "anchor": "120 rounds with two local epochs each",
+      "statement": "Round-count-weighted shared parameters and local readouts over 120 rounds of two local epochs.",
+      "scope": "implemented",
+      "symbols": [
+        {
+          "file": "code/roundhistory/federation.py",
+          "symbol": "common_state"
+        },
+        {
+          "file": "code/roundhistory/federation.py",
+          "symbol": "Federation.advance"
+        },
+        {
+          "file": "code/roundhistory/federation.py",
+          "symbol": "Federation.local_fit"
+        },
+        {
+          "file": "code/roundhistory/sitegroup.py",
+          "symbol": "coordinated_fit"
+        }
+      ]
+    },
+    {
+      "id": "grid",
+      "section": "4.7",
+      "page": 19,
+      "anchor": "a fixed grid of 24 configurations",
+      "statement": "24 configurations over state dimension, expansion factor, learning rate, local epochs and proximal weight.",
+      "scope": "engineering",
+      "symbols": [
+        {
+          "file": "code/roundhistory/heldout.py",
+          "symbol": "supplied_grid"
+        },
+        {
+          "file": "code/roundhistory/heldout.py",
+          "symbol": "tune"
+        }
+      ]
+    },
+    {
+      "id": "table-1",
+      "section": "Table 1",
+      "page": 9,
+      "anchor": "worst-to-best site spread",
+      "statement": "Site and aggregate AUROC for temporal and external cohorts, with within-region site spreads.",
+      "scope": "engineering",
+      "symbols": [
+        {
+          "file": "code/roundhistory/scorebook.py",
+          "symbol": "arm_reports"
+        },
+        {
+          "file": "code/roundhistory/discrimination.py",
+          "symbol": "site_spread"
+        },
+        {
+          "file": "code/roundhistory/heldout.py",
+          "symbol": "select_head"
+        }
+      ]
+    },
+    {
+      "id": "table-2-clinical",
+      "section": "Table 2",
+      "page": 9,
+      "anchor": "Volumetric density plus",
+      "statement": "Volumetric density plus age and questionnaire-based risk comparators.",
+      "scope": "engineering",
+      "symbols": [
+        {
+          "file": "code/roundhistory/transport.py",
+          "symbol": "fit_density_age"
+        },
+        {
+          "file": "code/roundhistory/transport.py",
+          "symbol": "clinical_comparison"
+        },
+        {
+          "file": "code/roundhistory/scorebook.py",
+          "symbol": "comparison"
+        }
+      ]
+    },
+    {
+      "id": "table-2-baselines",
+      "section": "Table 2",
+      "page": 9,
+      "anchor": "single image",
+      "statement": "Single-round imaging, recurrent, attention, federated averaging, proximal averaging and pooled comparators.",
+      "scope": "engineering",
+      "symbols": [
+        {
+          "file": "code/roundhistory/evolution.py",
+          "symbol": "ComparisonScan"
+        },
+        {
+          "file": "code/roundhistory/experiment.py",
+          "symbol": "Variant"
+        },
+        {
+          "file": "code/roundhistory/evolution.py",
+          "symbol": "proximal_penalty"
+        },
+        {
+          "file": "code/roundhistory/heldout.py",
+          "symbol": "pooled_reference"
+        }
+      ]
+    },
+    {
+      "id": "table-2-unavailable",
+      "section": "Table 2",
+      "page": 9,
+      "anchor": "Differentially private",
+      "statement": "Published prior-image, per-layer personalisation, batch-statistics and differentially private reference arms.",
+      "scope": "unavailable",
+      "symbols": [
+        {
+          "file": "code/roundhistory/scorebook.py",
+          "symbol": "comparison"
+        }
+      ]
+    },
+    {
+      "id": "table-3",
+      "section": "Table 3",
+      "page": 10,
+      "anchor": "Component ablation and interaction",
+      "statement": "Ablations for time, density, prior rounds, change, recurrence and federation, including the joint time–density interaction.",
+      "scope": "engineering",
+      "symbols": [
+        {
+          "file": "code/roundhistory/evolution.py",
+          "symbol": "Design"
+        },
+        {
+          "file": "code/roundhistory/evolution.py",
+          "symbol": "SharedHistory.forward"
+        },
+        {
+          "file": "code/roundhistory/scorebook.py",
+          "symbol": "ablation_table"
+        },
+        {
+          "file": "code/roundhistory/discrimination.py",
+          "symbol": "interaction"
+        }
+      ]
+    },
+    {
+      "id": "matched",
+      "section": "2.2, 4.10",
+      "page": 20,
+      "anchor": "conditional logistic regression",
+      "statement": "Four controls per case matched by site, age band, density and prior count. Conditional odds ratios per standard deviation.",
+      "scope": "implemented",
+      "symbols": [
+        {
+          "file": "code/roundhistory/matching.py",
+          "symbol": "match_controls"
+        },
+        {
+          "file": "code/roundhistory/matching.py",
+          "symbol": "conditional_fit"
+        },
+        {
+          "file": "code/roundhistory/scorebook.py",
+          "symbol": "association"
+        }
+      ]
+    },
+    {
+      "id": "stresses",
+      "section": "2.2",
+      "page": 4,
+      "anchor": "withholding 30% of prior rounds",
+      "statement": "Withholding 30% of priors, restricting prior count, omitting sites, scanner changes and threshold perturbation.",
+      "scope": "engineering",
+      "symbols": [
+        {
+          "file": "code/roundhistory/heldout.py",
+          "symbol": "robustness"
+        },
+        {
+          "file": "code/roundhistory/scorebook.py",
+          "symbol": "horizon_profile"
+        },
+        {
+          "file": "code/roundhistory/transport.py",
+          "symbol": "threshold_perturbation"
+        },
+        {
+          "file": "code/roundhistory/transport.py",
+          "symbol": "leave_site_out_figures"
+        }
+      ]
+    },
+    {
+      "id": "roc",
+      "section": "4.10",
+      "page": 20,
+      "anchor": "DeLong intervals for a single model",
+      "statement": "Single-model DeLong intervals, 2,000 site-stratified paired bootstrap resamples and Wilson intervals.",
+      "scope": "implemented",
+      "symbols": [
+        {
+          "file": "code/roundhistory/discrimination.py",
+          "symbol": "delong"
+        },
+        {
+          "file": "code/roundhistory/discrimination.py",
+          "symbol": "stratified_difference"
+        },
+        {
+          "file": "code/roundhistory/discrimination.py",
+          "symbol": "wilson"
+        }
+      ]
+    },
+    {
+      "id": "calibration",
+      "section": "4.7",
+      "page": 19,
+      "anchor": "mean absolute difference between predicted",
+      "statement": "Logistic calibration slope, intercept and mean absolute gap across risk deciles.",
+      "scope": "implemented",
+      "symbols": [
+        {
+          "file": "code/roundhistory/calibration.py",
+          "symbol": "mle_calibration"
+        },
+        {
+          "file": "code/roundhistory/calibration.py",
+          "symbol": "reliability"
+        },
+        {
+          "file": "code/roundhistory/calibration.py",
+          "symbol": "mean_absolute_gap"
+        }
+      ]
+    },
+    {
+      "id": "utility",
+      "section": "2.5, 4.4",
+      "page": 6,
+      "anchor": "a 24-month risk of 1.8%",
+      "statement": "Sensitivity, specificity, predictive values and decision-curve benefit at the 1.8% risk threshold.",
+      "scope": "implemented",
+      "symbols": [
+        {
+          "file": "code/roundhistory/discrimination.py",
+          "symbol": "confusion"
+        },
+        {
+          "file": "code/roundhistory/discrimination.py",
+          "symbol": "decision_curve"
+        },
+        {
+          "file": "code/roundhistory/discrimination.py",
+          "symbol": "fixed_specificity"
+        }
+      ]
+    },
+    {
+      "id": "table-4",
+      "section": "Table 4, 4.8",
+      "page": 10,
+      "anchor": "Scores were computed and withheld",
+      "statement": "Offline score coverage, latency and alert burden by site.",
+      "scope": "implemented",
+      "symbols": [
+        {
+          "file": "code/roundhistory/readback.py",
+          "symbol": "load_log"
+        },
+        {
+          "file": "code/roundhistory/readback.py",
+          "symbol": "coverage"
+        },
+        {
+          "file": "code/roundhistory/study.py",
+          "symbol": "workload_analysis"
+        }
+      ]
+    },
+    {
+      "id": "read-back",
+      "section": "2.6, 4.8",
+      "page": 19,
+      "anchor": "two radiologists independent of the developers",
+      "statement": "Adjudicated recommendation changes, additional imaging, reading time and cost.",
+      "scope": "implemented",
+      "symbols": [
+        {
+          "file": "code/roundhistory/readback.py",
+          "symbol": "readback"
+        },
+        {
+          "file": "code/roundhistory/readback.py",
+          "symbol": "reading_budget"
+        }
+      ]
+    },
+    {
+      "id": "stability",
+      "section": "4.8",
+      "page": 19,
+      "anchor": "total-variation distance",
+      "statement": "Total variation between consecutive windows of 500 scores and the 0.12 re-estimation trigger.",
+      "scope": "implemented",
+      "symbols": [
+        {
+          "file": "code/roundhistory/readback.py",
+          "symbol": "hist_distance"
+        },
+        {
+          "file": "code/roundhistory/readback.py",
+          "symbol": "drift_windows"
+        },
+        {
+          "file": "code/roundhistory/readback.py",
+          "symbol": "compare_limits"
+        }
+      ]
+    },
+    {
+      "id": "table-5",
+      "section": "Table 5, 4.9",
+      "page": 20,
+      "anchor": "each reader saw every case once",
+      "statement": "Crossed reader–case design, AUROC, sensitivity at 3.5% recall, reading time and density agreement.",
+      "scope": "engineering",
+      "symbols": [
+        {
+          "file": "code/roundhistory/readers.py",
+          "symbol": "crossed_design"
+        },
+        {
+          "file": "code/roundhistory/readers.py",
+          "symbol": "paired_reader_contrast"
+        },
+        {
+          "file": "code/roundhistory/readers.py",
+          "symbol": "reader_agreement"
+        },
+        {
+          "file": "code/roundhistory/consistency.py",
+          "symbol": "reader_arithmetic"
+        }
+      ]
+    },
+    {
+      "id": "table-6",
+      "section": "Table 6",
+      "page": 11,
+      "anchor": "Clinical workflow map",
+      "statement": "Acquisition, prior retrieval, elapsed time, tissue density, history, risk and clinical workflow.",
+      "scope": "documented",
+      "symbols": [
+        {
+          "file": "code/roundhistory/records.py",
+          "symbol": "Archive.accrue"
+        },
+        {
+          "file": "code/roundhistory/evolution.py",
+          "symbol": "SharedHistory.forward"
+        },
+        {
+          "file": "code/roundhistory/readback.py",
+          "symbol": "reading_budget"
+        }
+      ]
+    },
+    {
+      "id": "subgroups",
+      "section": "2.8",
+      "page": 8,
+      "anchor": "Tables S4",
+      "statement": "Density, age and acquisition-era subgroups.",
+      "scope": "engineering",
+      "symbols": [
+        {
+          "file": "code/roundhistory/scorebook.py",
+          "symbol": "subgroup_areas"
+        },
+        {
+          "file": "code/roundhistory/transport.py",
+          "symbol": "era_comparison"
+        }
+      ]
+    },
+    {
+      "id": "communication",
+      "section": "4.6",
+      "page": 19,
+      "anchor": "transmitted up and down",
+      "statement": "Parameter bytes per participant, direction and communication round.",
+      "scope": "implemented",
+      "symbols": [
+        {
+          "file": "code/roundhistory/federation.py",
+          "symbol": "state_size"
+        },
+        {
+          "file": "code/roundhistory/consistency.py",
+          "symbol": "reported_arithmetic"
+        }
+      ]
+    },
+    {
+      "id": "empirical",
+      "section": "2, 4.11",
+      "page": 21,
+      "anchor": "There is no record-level corpus",
+      "statement": "Source status of patient-level images, outcomes, score logs and reader observations.",
+      "scope": "unavailable",
+      "symbols": []
+    },
+    {
+      "id": "contributing-priors",
+      "section": "4.4, Table 6",
+      "page": 17,
+      "anchor": "the two preceding rounds that contributed most",
+      "statement": "Display of the two most influential prior rounds alongside the change rate.",
+      "scope": "unavailable",
+      "symbols": [
+        {
+          "file": "code/roundhistory/evolution.py",
+          "symbol": "Trajectory"
+        }
+      ]
+    }
+  ]
+}

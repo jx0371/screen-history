@@ -1,0 +1,6 @@
+PyTorch 2.11.0   BSD-3-Clause and bundled notices
+NumPy 2.4.3      BSD-3-Clause, 0BSD, MIT, Zlib, CC0-1.0
+SciPy 1.17.1     BSD-3-Clause and bundled notices
+                 Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.
+OmegaConf 2.3.0  BSD-3-Clause
+Ruff, Black, isort, mypy   MIT
